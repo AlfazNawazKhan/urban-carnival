@@ -1,11 +1,4 @@
-# Video Guide: Canva AI Features & Social Media Graphics
-
-**Original Tutorial**: Canva Tutorial (2026) – Best AI for Graphics Designs and Social Media Posts  
-**Instructor**: Julian Weber
-
----
-
-## 📌 Summary
+# 📌 Summary
 A fast-paced overview of Canva's AI design ecosystem, demonstrating rapid logo generation, Instagram story creation, Magic Expand photo generation, and automated mockup insertion.
 
 ---
